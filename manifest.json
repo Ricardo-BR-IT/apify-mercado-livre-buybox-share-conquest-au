@@ -1,0 +1,33 @@
+{
+  "slug": "apify-mercado-livre-buybox-share-conquest-au",
+  "name": "Mercado Livre Buybox Share & Conquest Auditor",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Intelligence",
+  "pitch_summary": "Automates daily Buybox ownership tracking across high-volume SKUs to calculate lost revenue share and identify competitor price-undercutting patterns. It triggers alerts when your listing loses the 'Full' badge or competitive price positioning, enabling rapid repricing decisions.",
+  "price_display": "$49/mo",
+  "actions": [
+    "track_buybox_ownership",
+    "calculate_lost_revenue_share",
+    "audit_competitor_price_gap"
+  ],
+  "sample_payload": {
+    "ml_listing_ids": [
+      "MLB123456789",
+      "MLB987654321"
+    ],
+    "target_competitor_ids": [
+      "seller_id_001",
+      "seller_id_002"
+    ],
+    "alert_threshold_percentage": 5.5,
+    "check_full_shipping_status": true,
+    "currency_code": "BRL",
+    "report_frequency_hours": 6
+  },
+  "scopes": [
+    "read:listings",
+    "read:orders",
+    "write:repricing_rules"
+  ],
+  "payment_url": "https://buy.stripe.com/28E6oJ9kde0y8OgcEr9MZ0P"
+}
